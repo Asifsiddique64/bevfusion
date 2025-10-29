@@ -119,6 +119,7 @@ if __name__ == "__main__":
         )
     elif args.dataset == "nuscenes" and args.version == "v1.0-mini":
         train_version = f"{args.version}"
+        print(f"Preparing mini dataset {train_version}")
         nuscenes_data_prep(
             root_path=args.root_path,
             info_prefix=args.extra_tag,
